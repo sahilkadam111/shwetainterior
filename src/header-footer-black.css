@@ -1,0 +1,14 @@
+/* Custom styles to make header and footer black */
+.header-black {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+.header-black * {
+  color: #fff !important;
+}
+
+.footer-black {
+  background: #000 !important;
+  color: #fff !important;
+}
